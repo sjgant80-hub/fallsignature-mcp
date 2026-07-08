@@ -1,0 +1,15 @@
+{
+  "name": "fallsignature-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for FallSignature · sovereign Ed25519 content signing.",
+  "transports": ["stdio"],
+  "capabilities": ["tools"],
+  "tools": [
+    "fallsignature_generate_keypair",
+    "fallsignature_sign",
+    "fallsignature_verify",
+    "fallsignature_quine_stamp"
+  ],
+  "resources": [],
+  "sdk": "@ai-native-solutions/fallsignature-sdk@^1.0.0"
+}
