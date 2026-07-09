@@ -1,40 +1,28 @@
 {
   "name": "@ai-native-solutions/fallsignature-mcp",
   "version": "1.0.0",
+  "description": "fallsignature MCP server · stdio wrapper around @ai-native-solutions/fallsignature-sdk",
   "type": "module",
-  "description": "MCP server for FallSignature - exposes Ed25519 keypair generation, sign, verify, and quine-mode signature stamps as MCP tools.",
-  "main": "./src/server.js",
+  "main": "src/index.js",
   "bin": {
-    "fallsignature-mcp": "./src/server.js"
+    "fallsignature-mcp": "src/index.js"
   },
-  "files": ["src/", "manifest.json", "README.md", "LICENSE"],
+  "files": ["src", "README.md", "LICENSE"],
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/index.js"
   },
-  "dependencies": {
-    "@ai-native-solutions/fallsignature-sdk": "^1.0.0",
-    "@modelcontextprotocol/sdk": "^1.0.0"
-  },
-  "keywords": [
-    "mcp",
-    "model-context-protocol",
-    "fallsignature",
-    "ed25519",
-    "signing",
-    "sovereign",
-    "ai-native-solutions"
-  ],
+  "keywords": ["fallsignature", "mcp", "model-context-protocol", "ai-native-solutions"],
   "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sjgant80-hub/fallsignature-mcp.git"
   },
-  "homepage": "https://github.com/sjgant80-hub/fallsignature-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallsignature-sdk": "^1.0.0"
+  },
   "publishConfig": {
     "access": "public"
-  },
-  "engines": {
-    "node": ">=20"
   }
 }
